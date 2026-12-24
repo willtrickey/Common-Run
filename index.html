@@ -11,31 +11,41 @@
         <main>
             <section>
             <p class="last-updated">Last updated: 24 December 2026</p>
-            <p>Common Run stores your data on your device, to provide the app's core features.</p>
+            <p>Common Run stores your data on your device, and in your own iCloud account if you use iCloud, to provide the app's core features. Some features send route or map locations to the services described below.</p>
             </section>
 
             <section>
                 <h2>Data the app uses</h2>
                 
                 <h3>Workout routes</h3>
-                <p>If you add a route by importing a file or sharing a workout, the route data is stored locally on your device. Routes are not stored anywhere else.</p>
+                <p>If you add a route by importing a file or sharing a workout, or draw one in the app, the route data is stored on your device.</p>
+                <p>If you are signed in to iCloud and it is available to the app, your routes also sync through your own private iCloud account, so they can appear on your other devices. We cannot see them. We do not store your routes on servers of our own.</p>
                 
                 <h3>Location data</h3>
                 <p>If you allow the app access to your live location, the app uses your live location to show your position on the map.</p>
-                <p>Workout routes you share may include precise location coordinates. These coordinates are used only to:</p>
+                <p>Workout routes you share may include precise location coordinates. These coordinates, and those of routes you draw, are used only to:</p>
                 <ul>
                     <li>Display your route</li>
                     <li>Calculate and show elevation data</li>
+                    <li>Load the maps around your route</li>
+                    <li>Suggest a name for your route, and find walking paths when you draw one</li>
                 </ul>
+            </section>
+
+            <section>
+                <h2>Maps</h2>
+                <p>Maps in the app are provided by Mapbox. To show a map, the app requests the area you are viewing from Mapbox. This includes the areas around your routes when it makes route pictures or saves maps for offline use. Like any internet request, this shares your IP address and basic device information with Mapbox.</p>
+                <p>Mapbox also collects usage data through its software in the app, which can include anonymous location data, to help improve its maps. This is on by default. You can turn it off at any time in the app's settings, under "Mapbox Telemetry". Mapbox handles this data under its own <a href="https://www.mapbox.com/legal/privacy">privacy policy</a>.</p>
+                <p>The app uses Apple's map services to find walking paths between points you draw, and to suggest a name based on where a route is. To do this, the relevant coordinates are sent to Apple.</p>
             </section>
 
             <section>
                 <h2>Elevation calculation</h2>
                 <p>To calculate elevation for a route, the route's coordinates are securely sent to a third-party elevation service (Open Topo Data) <strong>only</strong> to calculate elevation values.</p>
                 <ul>
-                    <li>Coordinates are sent only once when the route is saved.</li>
-                    <li>They are not used for advertising or tracking.</li>
-                    <li>They are not intentionally retained beyond processing.</li>
+                    <li>Coordinates are sent when you import or save a route that needs elevation data, when you ask the app to fetch it, and while you draw a route, shortly after each change.</li>
+                    <li>We do not use them for advertising or tracking.</li>
+                    <li>We do not keep a copy on servers of our own. Open Topo Data is run independently, and handles requests under its own terms.</li>
                 </ul>
             </section>
 
@@ -43,7 +53,7 @@
                 <h2>We do not sell, or use your data for anything else</h2>
                 <ul>
                     <li>We do not sell your data</li>
-                    <li>We do not use analytics or advertising SDKs</li>
+                    <li>We do not use advertising SDKs, or run analytics of our own. Mapbox collects usage data as described under "Maps", which you can turn off</li>
                     <li>We do not track you across apps or websites</li>
                     <li>We do not collect background location data</li>
                 </ul>
@@ -51,7 +61,8 @@
 
             <section>
                 <h2>Removing your data</h2>
-                <p>To remove your data, you can delete routes or the app at any time.</p>
+                <p>To remove your data, you can delete routes in the app at any time. If you use iCloud, deleting a route also removes it from your iCloud.</p>
+                <p>Deleting the app removes the data on your device, but routes synced to iCloud may remain there. To remove them, delete your routes in the app first, or manage the app's data in your iCloud storage settings.</p>
                 <p>The app is not intended for children under 13, and we do not knowingly collect personal information from children.</p>
                 <p>You can see when this policy was last updated at the top - "Last updated" date.</p>
             </section>
